@@ -1,0 +1,511 @@
+/* Fonts */
+
+@font-face {
+    font-family: 'vazir';
+    src: url(../fonts/Vazirmatn-Regular.ttf);
+}
+
+/* All Site */
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'vazir', sans-serif;
+}
+
+/* Header Style */
+
+header {
+    width: 100%;
+    height: 100px;
+    position: fixed;
+    top: -10px;
+    background-color: #fff;
+    z-index: 1;
+}
+
+.logo img {
+    padding: 42px 170px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+nav ul {
+    display: flex;
+    gap: 30px;
+    margin-top: -123px;
+    margin-left: 60px;
+}
+
+nav ul a {
+    text-decoration: none;
+    font-size: 16px;
+    color: #3A3E4E;
+}
+
+nav ul li {
+    list-style: none;
+}
+
+nav ul i {
+    margin-right: 6px;
+}
+
+/* Hero section Style */
+
+.hero-title {
+    width: 850px;
+    height: 500px;
+}
+
+.hero-title h2 {
+
+    font-size: 33px;
+    margin-right: 180px;
+    margin-top: 150px;
+}
+
+.hero-title span {
+    font-size: 17px;
+    color: #82716c;
+    margin-right: 185px;
+    line-height: 70px;
+
+}
+
+.button-1 {
+    border: 1px solid #21AA58;
+    background-color: #21AA58;
+    width: 185px;
+    height: 50px;
+    border-radius: 8px;
+    color: #fff;
+    font-size: 17px;
+    margin: 20px 190px;
+    cursor: pointer;
+
+}
+
+.button-1 svg {
+    width: 20px;
+    float: right;
+    margin: 5px 3px;
+    margin-right: 7px;
+}
+
+.button-2 {
+    border: 1px solid #21AA58;
+    background-color: transparent;
+    color: #21AA58;
+    width: 130px;
+    height: 50px;
+    border-radius: 8px;
+    font-size: 17px;
+    margin: -170px;
+    cursor: pointer;
+}
+
+.button-2 svg {
+    width: 20px;
+    float: right;
+    margin: 3px 1px;
+    margin-right: 7px;
+}
+
+.hero-image {
+    width: 30%;
+    transform: translate(-930px, -530px);
+}
+
+.hero-image img {
+    width: 450px;
+}
+
+/* Services-1 */
+
+.Service-span {
+    width: 500px;
+    color: #22161a;
+    margin-top: -500px;
+    font-size: 20px;
+    margin-right: 195px;
+}
+
+.service-opshion-contaner {
+    width: 1000px;
+    display: flex;
+    gap: 18px;
+    transform: translateX(-200px);
+}
+
+.service-opshion {
+    cursor: pointer;
+    margin-top: 50px;
+    width: 120px;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.service-opshion-mode {
+    border-bottom: 4px solid #21AA58;
+    padding: 20px;
+
+}
+
+.service-opshion-mode1:hover {
+    border-bottom: 4px solid #cde0d5;
+    padding: 20px;
+}
+
+.service-opshion img {
+    width: 70px;
+
+}
+
+.br-opshon {
+    width: 74%;
+    transform: translate(-200px, 30px);
+}
+
+/* Services-2 */
+
+.service-contaner-opshon {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    margin-top: 65px;
+    box-sizing: border-box;
+    width: 75%;
+    gap: 15px;
+    margin-right: 200px;
+}
+
+.service-cart-opshion {
+    display: flex;
+    flex-direction: column;
+    margin-top: 50px;
+    background-color: #efeff382;
+    width: 350px;
+    box-sizing: border-box;
+    margin: 0;
+    height: 80px;
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+.service-cart-opshion img {
+    width: 70px;
+    transform: translate(-260px, -65px);
+}
+
+.service-cart-opshion span {
+    color: #181a1c;
+    font-size: 18px;
+    transform: translate(-15px, 15px);
+}
+
+.service-cart-opshion p {
+    color: #797c8670;
+    font-size: 15px;
+    margin-right: 15px;
+    margin-top: 15px;
+}
+
+/* Snapp Baner */
+
+.baner-snapp {
+    width: 70%;
+    margin: 1px auto;
+
+}
+
+.baner-snapp img {
+    width: 100%;
+}
+
+/* Navgan Snapp */
+
+.navgan {
+    width: 100%;
+    height: 2080px;
+    background-color: #EEEFFF;
+    margin-top: -10px;
+}
+
+.navgan h3 {
+    display: flex;
+    justify-content: center;
+    padding: 55px;
+    font-size: 35px;
+}
+
+.navgan p {
+    font-size: 21px;
+    display: flex;
+    justify-content: center;
+    margin-top: -30px;
+}
+
+.navgan button {
+    width: 150px;
+    height: 45px;
+    font-size: 19px;
+    border-radius: 8px;
+    margin: 40px 45% 0px 0px;
+    border: none;
+    background-color: #21AA58;
+    color: #fff;
+    cursor: pointer;
+
+}
+
+.navgan video {
+    width: 80%;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 50px 150px;
+}
+
+.navgan-cart-opshon {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    width: 80%;
+    height: 1000px;
+    margin-right: 160px;
+
+}
+
+.navgan-cart {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 550px;
+    height: 280px;
+    background-color: #fff;
+    border-radius: 20px;
+    margin: 30px;
+}
+
+.navgan-cart img {
+    width: 110px;
+    margin-top: -30px;
+}
+
+.navgan-cart span {
+    margin-top: 30px;
+    font-size: 20px;
+}
+
+.navgan-cart p {
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+/* Services Card  */
+
+.opshon-card {
+    display: flex;
+    justify-content: space-between;
+    height: 40px;
+    width: 80%;
+    margin: 50px auto;
+}
+
+.opshon-card h3 {
+    margin-right: 45px;
+    font-weight: 500;
+    font-size: 20px;
+
+}
+
+.opshon-card-btn button {
+    background: transparent;
+    width: 50px;
+    height: 50px;
+    border: none;
+    float: right;
+}
+
+.opshon-card-btn button:hover {
+    background-color: #f4f6f4;
+    border-radius: 50%;
+    padding: 15px;
+}
+
+.opshon-card-btn i {
+    color: #D4D5D9;
+}
+
+.opshon-card-contaner {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    width: 100%;
+    height: 190px;
+    margin-top: -30px;
+}
+
+.opshon-card-product {
+    width: 368px;
+    height: 144px;
+    position: relative;
+    box-shadow: 5px 35px 10px #cde0d5;
+    border-radius: 10px;
+
+}
+
+.opshon-card-product img {
+    width: 368px;
+    height: 144px;
+    object-fit: cover;
+    border-radius: 10px 10px 0 0;
+}
+
+.opshon-card-product-2 {
+    display: flex;
+    align-items: center;
+    background-color: #fff;
+    width: 100%;
+    height: 70px;
+    margin-top: -50px;
+    position: absolute;
+    border-radius: 0 0 10px 10px;
+}
+
+.opshon-card-product-2 img {
+    width: 40px;
+    height: 40px;
+    margin: 10px;
+}
+
+.opshon-card-product-2 span {
+    margin-top: 5px;
+}
+
+.opshon-card-product-2 button {
+    border: 1px solid #21AA58;
+    background: transparent;
+    border-radius: 7px;
+    width: 110px;
+    height: 37px;
+    padding: 5px;
+    color: #21AA58;
+    margin-right: 10px;
+}
+
+.opshon-card-product-2 button:hover {
+    background-color: #dbe6e0;
+}
+
+/* Blog */
+
+.main-blog {
+    width: 75%;
+    height: 50px;
+    margin: 20px auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+.main-blog h3 {
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.main-blog button {
+    border-radius: 6px;
+    height: 50px;
+    width: 200px;
+    border: #E9F6EE;
+    background-color: #E9F6EE;
+    color: #21AA58;
+    font-size: 14px;
+}
+
+.main-blog i {
+    color: #21AA58;
+    margin-right: 6px;
+
+}
+
+.main-blog button:hover {
+    background-color: #dee7e2;
+}
+
+.main-blog-contaner {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    width: 100%;
+    height: 400px;
+}
+
+.blog-contaner {
+    width: 380px;
+    height: 400px;
+}
+
+.blog-contaner img {
+    width: 380px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.blog-contaner span {
+    font-size: 20px;
+}
+
+.blog-contaner p {
+    color: #3A3E4E;
+    margin-top: 15px;
+}
+
+/* Footer */
+
+.main-footer {
+    height: 300px;
+}
+
+.nav-footer {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    font-size: 17px;
+    margin-top: 20px;
+}
+
+.nav-footer a {
+    text-decoration: none;
+    color: #3A3E4E;
+}
+
+.nav-footer li {
+    list-style: none;
+}
+
+.icon {
+    width: 200px;
+    margin-top: -250px;
+    display: flex;
+    margin-right: 650px;
+    gap: 10px;
+}
+
+.namad {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+    gap: 150px;
+}
